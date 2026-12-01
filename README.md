@@ -1,4 +1,4 @@
-## Updated on 2026.11.30
+## Updated on 2026.12.01
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -131,14 +131,14 @@
 |**2026-02-09**|**Specification Vibing for Automated Program Repair**|Taohong Zhu et.al.|[2602.08263](http://arxiv.org/abs/2602.08263)|null|
 |**2026-04-06**|**ComPass: Contrastive Learning for Automated Patch Correctness Assessment in Program Repair**|Quanjun Zhang et.al.|[2602.07561](http://arxiv.org/abs/2602.07561)|null|
 
-<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 
 ## Patch Validation
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
 |**2026-11-25**|**PACL: Patch-based Admissibility and Conservative Limiting framework for bound-preserving compact single-step DG methods for hyperbolic conservation laws**|Yue Wu et.al.|[2611.33574](http://arxiv.org/abs/2611.33574)|null|
-|**2026-11-24**|**Building a Unified Inline Code Editing Model for GitHub Copilot**|Microsoft CodeAI Team et.al.|[2611.33314](http://arxiv.org/abs/2611.33314)|null|
+|**2026-11-24**|**Building a Unified Inline Code Editing Model for GitHub Copilot**| Microsoft CodeAI Team et.al.|[2611.33314](http://arxiv.org/abs/2611.33314)|null|
 |**2026-11-24**|**Learning in the Passive Space: End-to-End Muti-Order Port-Hamiltonian Macromodeling**|Benchao Zhu et.al.|[2611.28778](http://arxiv.org/abs/2611.28778)|null|
 |**2026-11-17**|**RefinementGuard: Counterexample-Directed Semantic Qualification for Hidden Agent-Tool Execution**|Adhyayan Veer Singh et.al.|[2611.23611](http://arxiv.org/abs/2611.23611)|null|
 |**2026-10-26**|**Decided or Open? Comparing Program Repair Techniques When Patch Correctness Is Unknown**|Sadnan Nafis et.al.|[2611.23287](http://arxiv.org/abs/2611.23287)|null|
@@ -211,7 +211,7 @@
 |**2026-01-29**|**Abstain and Validate: A Dual-LLM Policy for Reducing Noise in Agentic Program Repair**|José Cambronero et.al.|[2510.03217](http://arxiv.org/abs/2510.03217)|null|
 |**2025-10-03**|**Automated Repair of OpenID Connect Programs (Extended Version)**|Tamjid Al Rahat et.al.|[2510.02773](http://arxiv.org/abs/2510.02773)|null|
 
-<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
