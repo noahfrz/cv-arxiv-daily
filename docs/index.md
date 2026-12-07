@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.06
+## Updated on 2026.12.07
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Vulnerability Repair
@@ -132,7 +132,7 @@ layout: default
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
 |**2026-11-25**|**PACL: Patch-based Admissibility and Conservative Limiting framework for bound-preserving compact single-step DG methods for hyperbolic conservation laws**|Yue Wu et.al.|[2611.33574](http://arxiv.org/abs/2611.33574)|null|
-|**2026-11-24**|**Building a Unified Inline Code Editing Model for GitHub Copilot**| Microsoft CodeAI Team et.al.|[2611.33314](http://arxiv.org/abs/2611.33314)|null|
+|**2026-11-24**|**Building a Unified Inline Code Editing Model for GitHub Copilot**|Microsoft CodeAI Team et.al.|[2611.33314](http://arxiv.org/abs/2611.33314)|null|
 |**2026-11-24**|**Learning in the Passive Space: End-to-End Muti-Order Port-Hamiltonian Macromodeling**|Benchao Zhu et.al.|[2611.28778](http://arxiv.org/abs/2611.28778)|null|
 |**2026-11-17**|**RefinementGuard: Counterexample-Directed Semantic Qualification for Hidden Agent-Tool Execution**|Adhyayan Veer Singh et.al.|[2611.23611](http://arxiv.org/abs/2611.23611)|null|
 |**2026-10-26**|**Decided or Open? Comparing Program Repair Techniques When Patch Correctness Is Unknown**|Sadnan Nafis et.al.|[2611.23287](http://arxiv.org/abs/2611.23287)|null|
