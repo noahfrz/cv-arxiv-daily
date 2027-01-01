@@ -1,4 +1,4 @@
-## Updated on 2026.12.31
+## Updated on 2027.01.01
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -13,6 +13,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-31**|**EviFix: Strategy-Constrained Evidence Reasoning for Automated Vulnerability Repair**|Fujie Zhou et.al.|[2612.50929](http://arxiv.org/abs/2612.50929)|null|
 |**2026-12-27**|**Do LLM Vulnerability Detection Agents Respond to Retrieved Evidence? A Counterfactual Audit with TrustLens**|Gaoyuan Du et.al.|[2612.43901](http://arxiv.org/abs/2612.43901)|null|
 |**2026-12-25**|**LLM-Based High-Precision Detection of Vulnerable Method APIs in Third-Party Libraries**|Geng Li et.al.|[2612.42349](http://arxiv.org/abs/2612.42349)|null|
 |**2026-12-23**|**Beyond Linear Exploration: Tree-Guided Code Retrieval for Automated Program Repair**|Jiawen Song et.al.|[2612.38524](http://arxiv.org/abs/2612.38524)|null|
@@ -138,7 +139,7 @@
 |**2026-02-09**|**Specification Vibing for Automated Program Repair**|Taohong Zhu et.al.|[2602.08263](http://arxiv.org/abs/2602.08263)|null|
 |**2026-04-06**|**ComPass: Contrastive Learning for Automated Patch Correctness Assessment in Program Repair**|Quanjun Zhang et.al.|[2602.07561](http://arxiv.org/abs/2602.07561)|null|
 
-<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20270101>back to top</a>)</p>
 
 ## Patch Validation
 
@@ -227,7 +228,7 @@
 |**2026-01-29**|**Abstain and Validate: A Dual-LLM Policy for Reducing Noise in Agentic Program Repair**|José Cambronero et.al.|[2510.03217](http://arxiv.org/abs/2510.03217)|null|
 |**2025-10-03**|**Automated Repair of OpenID Connect Programs (Extended Version)**|Tamjid Al Rahat et.al.|[2510.02773](http://arxiv.org/abs/2510.02773)|null|
 
-<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20270101>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors

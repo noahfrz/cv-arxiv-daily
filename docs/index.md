@@ -2,13 +2,14 @@
 layout: default
 ---
 
-## Updated on 2026.12.31
+## Updated on 2027.01.01
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Vulnerability Repair
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**EviFix: Strategy-Constrained Evidence Reasoning for Automated Vulnerability Repair**|Fujie Zhou et.al.|[2612.50929](http://arxiv.org/abs/2612.50929)|null|
 |**2026-12-27**|**Do LLM Vulnerability Detection Agents Respond to Retrieved Evidence? A Counterfactual Audit with TrustLens**|Gaoyuan Du et.al.|[2612.43901](http://arxiv.org/abs/2612.43901)|null|
 |**2026-12-25**|**LLM-Based High-Precision Detection of Vulnerable Method APIs in Third-Party Libraries**|Geng Li et.al.|[2612.42349](http://arxiv.org/abs/2612.42349)|null|
 |**2026-12-23**|**Beyond Linear Exploration: Tree-Guided Code Retrieval for Automated Program Repair**|Jiawen Song et.al.|[2612.38524](http://arxiv.org/abs/2612.38524)|null|
